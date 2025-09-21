@@ -1,0 +1,51 @@
+<!-- form to sign up -->
+
+<% layout("/layouts/boilerplate") %>
+<div class="row mt-3">
+  <h1 class="col-6 offset-3">SignUp on Arovia</h1>
+  <div class="col-6 offset-3">
+    <form action="/signup" method="POST" class="needs-validation" novalidate>
+      <!-- username box -->
+      <div class="mb-3">
+        <label for="username" class="form-label">Username</label>
+        <!-- creating obj for easy coding in app.js -->
+        <input
+          name="username"
+          id="username"
+          type="text"
+          class="form-control"
+          required
+        />
+        <!-- this msg will be shown only when title is correct -->
+        <div class="valid-feedback">Looks good!</div>
+      </div>
+
+      <!-- email box -->
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <!-- creating obj for easy coding in app.js -->
+        <input
+          name="email"
+          id="email"
+          type="email"
+          class="form-control"
+          required
+        />
+      </div>
+
+      <!-- password box -->
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <!-- creating obj for easy coding in app.js -->
+        <input
+          name="password"
+          id="password"
+          type="password"
+          class="form-control"
+          required
+        />
+      </div>
+      <button class="btn btn-success">SignUp</button>
+    </form>
+  </div>
+</div>

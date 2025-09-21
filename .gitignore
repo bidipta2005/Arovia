@@ -1,0 +1,4 @@
+# won't be uploading these files to github
+
+.env
+node_modules/
